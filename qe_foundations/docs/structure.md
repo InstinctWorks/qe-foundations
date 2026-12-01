@@ -11,9 +11,10 @@ This repository contains reusable Python utilities and serves as the foundation 
 | `qe_foundations/` | Main Python package containing reusable functionality. | Monday |
 | `qe_foundations/utils/` | String, number, date, and test-data generation utilities. | Monday |
 | `qe_foundations/ingestion/` | CSV, JSON, and XML ingestion and validation. | Tuesday |
-| `tests/` | Automated tests using PyTest. | Wednesday onward |
-| `data/` | Sample input files and test data. | Tuesday |
-| `docs/` | Project documentation and reflection notes. | Monday onward |
+| `qe_foundations/validation/` | SQL rule parsing and the validation runner. | Thursday |
+| `qe_foundations/tests/` | Automated tests using unittest/PyTest. | Wednesday onward |
+| `qe_foundations/data/` | Seed data and schema for the validation runner. | Tuesday |
+| `qe_foundations/docs/` | Project documentation and reflection notes. | Monday onward |
 | `sql/` | SQL validation queries and joins. | Thursday–Friday |
 
 ## Weekly Development Plan
